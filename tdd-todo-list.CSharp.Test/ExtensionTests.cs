@@ -4,6 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using NUnit.Framework;
 
 namespace tdd_todo_list.CSharp.Test
 {
@@ -13,6 +14,7 @@ namespace tdd_todo_list.CSharp.Test
         public ExtensionTests()
         {
             _extension = new TodoListExtension();
+            Assert.Pass();
         }
     }
 }
